@@ -1,0 +1,21 @@
+### Ambil semua data inventaris, karna fungsi GET adalah mendapatkan data
+GET http://127.0.0.1:8787/api/inventaris
+
+### Ambil detail data satu barang berdasarkan id
+GET http://127.0.0.1:8787/api/inventaris/1
+
+### Tambah barang inventaris baru, karna fungsi POST yaitu mengirimkan data. alurnya tuh Browser ngirim isian formulir ke Hono
+POST http://127.0.0.1:8787/api/inventaris
+Content-Type: application/json 
+
+{
+  "nama": "Access Point UniFi",
+  "kategori": "router",
+  "jumlah": 2,
+  "kondisi": "baik"
+} 
+
+// application/json tahu server bahwa isi data yang dikirim di body request berformat JSON.
+
+### Cek kembali daftar inventaris setelah POST, ini datanya udah lengkap
+GET http://127.0.0.1:8787/api/inventaris
