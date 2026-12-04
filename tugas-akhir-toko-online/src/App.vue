@@ -47,7 +47,11 @@ const selectProduct = (product) => {
   <div class="app">
     <!-- Header / Navbar -->
     <header class="navbar">
-      <div class="brand">🛍️ TokoKita</div>
+      <img
+        src="/headertoko.png"
+        alt="Header Toko"
+        class="navbar-banner"
+      />
     </header>
 
     <!-- Konten Utama -->
@@ -101,20 +105,20 @@ body {
 }
 
 .navbar {
-  background: #059669;
-  color: #fff;
-  padding: 1rem 2rem;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  position: sticky;
+  background: #ffffff;
+  padding: 0;
+  display: block;
+  position: static;
   top: 0;
   z-index: 10;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
 }
 
-.brand {
-  font-size: 1.4rem;
-  font-weight: 700;
+.navbar-banner {
+  display: block;
+  width: 100%;
+  max-height: 200%;
+  object-fit: cover;
 }
 
 .container {
